@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Data (interim)
+data/interim/*
+
+# Logs
+*.log
