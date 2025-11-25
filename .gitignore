@@ -9,3 +9,10 @@ data/interim/*
 
 # Logs
 *.log
+
+# Environment files
+venv_personality_analysis/
+.env/
+
+# Compiled Python files
+*.pyc
